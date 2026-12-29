@@ -1,0 +1,50 @@
+h1{
+    background-color: brown;
+    color: white;
+    border: 3px solid black;
+    text-align: center;
+    width: 600px;
+}
+.container{
+    position: relative;
+    width: 600px;
+    height: 400px;
+    background-color: antiquewhite;
+    border: 3px solid black; 
+}
+.dv1{
+    position: absolute;
+    width: 150px;
+    height: 240px;
+    background-color: rgb(154, 41, 41);
+    border: 3px solid rgb(4, 4, 141); 
+    top: 60px;
+    left: 20px;
+    padding: 10px ;
+}
+.dv2{
+    position: absolute;
+    width: 150px;
+    height: 240px;
+    background-color: rgb(30, 60, 141);
+    border: 3px solid rgb(198, 222, 14); 
+    top: 60px;
+    left: 212px;
+    padding: 10px ;
+}
+.dv3{
+    position: absolute;
+    width: 150px;
+    height: 240px;
+    background-color: rgb(189, 237, 15);
+    border: 3px solid rgb(220, 22, 22); 
+    top: 60px;
+    left: 404px;
+    padding: 10px ;
+}
+img{
+    width: 150px;
+    height: 240px;
+    max-width: 95%;
+    box-shadow: 3px 3px 4px gray;
+}
