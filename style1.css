@@ -4,6 +4,7 @@ h1{
     border: 3px solid black;
     text-align: center;
     width: 600px;
+  margin: auto;
 }
 .container{
     position: relative;
@@ -11,6 +12,8 @@ h1{
     height: 400px;
     background-color: antiquewhite;
     border: 3px solid black; 
+  margin: auto;
+  margin-top: 20px;
 }
 .dv1{
     position: absolute;
